@@ -72,7 +72,7 @@ export function StudentTable({ refreshTrigger }: StudentTableProps) {
           <TableHeader>
             <TableRow className="bg-gradient-to-r from-primary/5 to-accent/5 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10">
               <TableHead className="w-12"></TableHead>
-              <TableHead className="text-primary font-bold">Name</TableHead>
+              <TableHead className="text-yellow-500 font-bold">Name</TableHead>
               <TableHead className="text-primary font-bold hidden sm:table-cell">Student ID</TableHead>
               <TableHead className="text-primary font-bold hidden md:table-cell">Email</TableHead>
               <TableHead className="text-primary font-bold hidden lg:table-cell">Phone</TableHead>
